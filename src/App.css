@@ -1,0 +1,82 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  background-color: #e8f0e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 36px 40px 40px;
+  width: 100%;
+  max-width: 300px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.form-title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #111;
+  text-align: center;
+  margin-bottom: 28px;
+  line-height: 1.2;
+}
+
+.field { margin-bottom: 14px; }
+
+.field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.field input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  outline: none;
+  font-size: 0.88rem;
+  color: #222;
+  padding: 6px 2px;
+  background: transparent;
+}
+
+.field input::placeholder { color: #bbb; }
+.field input:focus { border-bottom-color: #555; }
+
+.error-msg {
+  margin-top: 4px;
+  font-size: 0.78rem;
+  color: #e53935;
+}
+
+.btn-register {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-register:hover { background-color: #1d4ed8; }
